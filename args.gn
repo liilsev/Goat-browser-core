@@ -1,10 +1,10 @@
-# Copyright 2026 Aerium Browser
+# Copyright 2026 Goat Browser
 # SPDX-License-Identifier: GPL-3.0-only
 
 target_os = "android"
 target_cpu = "arm64"
 is_desktop_android = true
-chrome_public_manifest_package = "com.aeriumbrowser.core"
+chrome_public_manifest_package = "com.goat.browser.core"
 
 is_official_build = true
 is_debug = false
